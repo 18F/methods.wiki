@@ -27,3 +27,5 @@ Each alternate layout has its own set of master pages. You can tell which pages 
 ### For printing at home
 
 ### For desktop preview (not intended for print)
+
+## Packaging the files to put online
