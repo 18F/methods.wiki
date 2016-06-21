@@ -1,5 +1,3 @@
-# How to edit and export the InDesign files
-
 ## Editing
 1. **Open the master InDesign file:** `18F-Method-Cards-final.indd` 
 All exported versions of the method cards are contained in alternate layouts within this file. Using alternate layouts allows us to export different formats of the same product from one file.
