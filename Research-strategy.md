@@ -7,7 +7,7 @@ _Frequency: weekly_
 
 The team should designate one person to look at our Google Analytics dashboard each week, document progress toward our goals, and identify potential problem areas. 
 
-### Hypotheses and how to test them ###
+### Hypotheses ###
 Here are some hypotheses we are currently testing and how analytics will help us. 
  
 We believe that outreach and improvements to the site will result in more government users learning about and using the cards. We'll know we're right when we see the number of government visitors to the site increase. 
