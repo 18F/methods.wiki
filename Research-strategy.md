@@ -30,12 +30,18 @@ We’d also like to use analytics to help us refine our product strategy. Tracki
 
 
 ## Feature-focused testing
-_Frequency: varies_
+_Frequency: ~quarterly_
 
-TBD
+For course correction and input on specific features or UI components, we will talk with users regularly to get their feedback. These interviews should focus on a handful of tasks, features, or user interface components and should take about 30 minutes. 
+
+It’s often said that [85% of usability issues](https://www.nngroup.com/articles/why-you-only-need-to-test-with-5-users/) are found by talking with five users during an iterative testing process, so we will aim to talk to about five users in each round. 
+
+There are many methods for analyzing usability test data ranging in the time and experience they require. If the team does not have a dedicated user researcher, a lightweight way of prioritizing which issues to address is to use [severity ratings](https://www.nngroup.com/articles/how-to-rate-the-severity-of-usability-problems/) that look at the frequency, impact, and persistence of the problem.
 
 
-## Full experience usability testing
-_Frequency: ~every 6 months_
+## Full experience usability testing ##
+_Frequency:  ~bi-annually_
 
-TBD
+End-to-end testing differs from feature-focused testing since the team is trying to assess the entire experience of the product. 
+
+The team should use affinity diagramming to pull out salient themes across test sessions, document the themes we identify, and the evidence for why that theme is present. We can then prioritize issues in the same way we would for feature-focused testing using severity ratings.
