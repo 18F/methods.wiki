@@ -5,7 +5,7 @@ This page describes the research activities the Method Cards team should regular
 ## Analytics reporting
 _Frequency: weekly_
 
-The team should designate one person to look at our Google Analytics dashboard each week, document progress toward our goals, and identify potential problem areas. 
+The team should designate one person to look at our Google Analytics dashboard each week, document progress toward our goals [here](https://docs.google.com/a/gsa.gov/spreadsheets/d/1Fpkdcys3OgM1HXQN2jA2Q2920fBLrt04bH3QHWsdJHo/edit?usp=sharing), and identify potential problem areas. 
 
 ### Hypotheses ###
 Here are some hypotheses we are currently testing and how analytics will help us. 
