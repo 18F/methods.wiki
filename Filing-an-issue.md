@@ -11,7 +11,7 @@ Not all of these will apply to all issues. But when they do, it’s very helpful
 - **To dos:** if your issue is an enhancement, a list of improvements or steps to help us meet the goal of the enhancement
 
 ## Labels
-This is the list of some of the labels we currently apply to issues. It should give you some idea of the sorts of issues we expect. But if you want to raise something else, go for it. (Note: You can also apply these labels to pull requests.) 
+This is an explanatory list of some of [the labels we apply to issues](https://github.com/18F/methods/labels). It should give you some idea of the sorts of issues we expect. But if you want to raise something else, go for it. (Note: You can also apply these labels to pull requests.) 
 
 - `bug` tells us that Methods is doing something it probably should not.
 - `content` denotes changes to the language used to define and explain the Methods.
