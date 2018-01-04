@@ -23,4 +23,4 @@ This is an explanatory list of some of [the labels we apply to issues](https://g
 - `print` This issue concerns Methods as they appear in print.
 - `question` this issue raises a question about Methods.
 - `won't fix` 18F staffers do not plan to act on this issue. (You should expect an explanation if we apply this label.)
-- `work in progress` means we are in the process of addressing this issue.
+- `work in progress` 18F is in the process of addressing this issue.
