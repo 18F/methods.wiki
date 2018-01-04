@@ -11,16 +11,16 @@ Not all of these will apply to all issues. But when they do, it’s very helpful
 - **To dos:** if your issue is an enhancement, a list of improvements or steps to help us meet the goal of the enhancement
 
 ## Labels
-This is the list of labels we currently use for different types of issues. It should give you some idea of the sorts of issues we expect. (You can also apply these labels to pull requests.) But if you want to raise something else, go for it.
+This is the list of some of the labels we currently apply to issues. It should give you some idea of the sorts of issues we expect. But if you want to raise something else, go for it. (Note: You can also apply these labels to pull requests.) 
 
-- `bug` tells us that Methods is doing something it probably should not. Try to keep this to interactive, layout, or visual design issues for the digital version. Print design issues should go under `print cards`.
-- `copy edit` denotes changes to language, which tells us we need to make the change twice: in the digital version and on the printable method cards. Even if the issue only exists in one place, we want to check it in both.
-- `duplicate` suggests that this issue might be the same as another issue. If you tell us what issue that is, we will look into it and decide whether to combine them.
-- `enhancement` means you’re suggesting a way to make Methods better. This is different from `bug` because it’s not suggesting there’s something wrong with the current state.
-- `help wanted` is a request for assistance, usually by 18F to the world, but if you just can’t figure something out about something you’re trying to do with Methods, feel free to use this label.
+- `bug` tells us that Methods is doing something it probably should not.
+- `content` denotes changes to the language used to define and explain the Methods.
+- `duplicate` suggests that this issue might be the same as another issue.
+- `enhancement` is a suggestion for making the Methods better.
+- `help wanted` is a request for assistance.
 - `invalid` comes after the fact to say the issue is either inaccurate or misplaced.
-- `new method` tells us you are submitting a design research method that we don’t currently describe.
-- `print cards` is for design changes to the printable cards that may require a bit more time from an 18F visual designer to address.
+- `new method` is for submitting a new method that we don’t currently describe.
+- `print cards` is for design changes to the printable cards.
 - `question` raises any kind of question at all you have about Methods.
-- `wontfix` should come from 18F staffers. It acknowledges the issue — usually a bug or enhancement — but says we are not going to do something with it. You should expect an explanation if we apply this label.
+- `wontfix` should come from 18F staffers. It acknowledges the issue — usually a bug or enhancement — but says do not plan to act on it. You should expect an explanation if we apply this label.
 - `work in progress` means we are in the process of addressing this issue.
