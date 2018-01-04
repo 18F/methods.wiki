@@ -1,7 +1,16 @@
-### Issues and labels
+See something amiss? Let us know! Before you do, though, please search the [existing list of issues](https://github.com/18f/methods/issues) to see if someone has already alerted us to this issue.
 
-If there’s anything you’d like to understand about Methods, submit an issue about it. If you see something that should be fixed but don’t want to do so yourself, submit an issue. If you have an idea for an improvement... well, you get the idea.
+#@ What to include in an issue
 
+Not all of these will apply to all issues. But when they do, it’s very helpful to see them (special thanks to @ondrae for [the suggestion of this list](https://github.com/18F/open-source-guide/issues/15#issuecomment-129552978)).
+
+- **Description:** okay, this one does apply to all issues. :)
+- **How to reproduce:** if your issue is a bug, any information about how we can see it ourselves
+- **Screenshots:** similarly, so we can see what you’re seeing
+- **Files:** anything with helpful information about the issue
+- **To dos:** if your issue is an enhancement, a list of improvements or steps to help us meet the goal of the enhancement
+
+## Labels
 This is the list of labels we currently use for different types of issues. It should give you some idea of the sorts of issues we expect. (You can also apply these labels to pull requests.) But if you want to raise something else, go for it.
 
 - `bug` tells us that Methods is doing something it probably should not. Try to keep this to interactive, layout, or visual design issues for the digital version. Print design issues should go under `print cards`.
@@ -15,13 +24,3 @@ This is the list of labels we currently use for different types of issues. It sh
 - `question` raises any kind of question at all you have about Methods.
 - `wontfix` should come from 18F staffers. It acknowledges the issue — usually a bug or enhancement — but says we are not going to do something with it. You should expect an explanation if we apply this label.
 - `work in progress` means we are in the process of addressing this issue.
-
-### What to include in an issue
-
-Not all of these will apply to all issues. But when they do, it’s very helpful to see them (special thanks to @ondrae for [the suggestion of this list](https://github.com/18F/open-source-guide/issues/15#issuecomment-129552978)).
-
-- **Description:** okay, this one does apply to all issues. :)
-- **How to reproduce:** if your issue is a bug, any information about how we can see it ourselves
-- **Screenshots:** similarly, so we can see what you’re seeing
-- **Files:** anything with helpful information about the issue
-- **To dos:** if your issue is an enhancement, a list of improvements or steps to help us meet the goal of the enhancement
