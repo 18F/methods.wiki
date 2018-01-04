@@ -1,6 +1,6 @@
 See something amiss? Let us know! Before you do, though, please search the [existing list of issues](https://github.com/18f/methods/issues) to see if someone has already alerted us to this issue.
 
-#@ What to include in an issue
+## What to include
 
 Not all of these will apply to all issues. But when they do, it’s very helpful to see them (special thanks to @ondrae for [the suggestion of this list](https://github.com/18F/open-source-guide/issues/15#issuecomment-129552978)).
 
