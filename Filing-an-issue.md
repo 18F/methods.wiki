@@ -13,14 +13,14 @@ Not all of these will apply to all issues. But when they do, it’s very helpful
 ## Labels
 This is an explanatory list of some of [the labels we apply to issues](https://github.com/18F/methods/labels). It should give you some idea of the sorts of issues we expect. But if you want to raise something else, go for it. (Note: You can also apply these labels to pull requests.) 
 
-- `bug` tells us that Methods is doing something it probably should not.
-- `content` denotes changes to the language used to define and explain the Methods.
-- `duplicate` suggests that this issue might be the same as another issue.
-- `enhancement` is a suggestion for making the Methods better.
-- `help wanted` is a request for assistance.
-- `invalid` comes after the fact to say the issue is either inaccurate or misplaced.
-- `new method` is for submitting a new method that we don’t currently describe.
-- `print cards` is for design changes to the printable cards.
-- `question` raises any kind of question at all you have about Methods.
-- `wontfix` should come from 18F staffers. It acknowledges the issue — usually a bug or enhancement — but says do not plan to act on it. You should expect an explanation if we apply this label.
+- `bug` This issue acknowledges that Methods is doing something it probably should not.
+- `content` This issue concerns the language used to define and explain the Methods.
+- `duplicate` This issue might be the same as another issue.
+- `enhancement` This issue contains a suggestion for making the Methods better.
+- `help wanted` This issue could use additional input.
+- `invalid` This issue is either inaccurate or misplaced.
+- `new method` This issue concerns a method that that is not currently described.
+- `print` This issue concerns Methods as they appear in print.
+- `question` this issue raises a question about Methods.
+- `won't fix` 18F staffers do not plan to act on this issue. (You should expect an explanation if we apply this label.)
 - `work in progress` means we are in the process of addressing this issue.
