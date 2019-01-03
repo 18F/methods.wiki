@@ -1,5 +1,3 @@
-# 2019 Goals
-
 These goals were articulated by the 18F Methods team to guide work in 2019. Quarterly goals will be set in Milestones and project planning will be conducted on GitHub. We welcome questions, comments, and feedback!
 
 ## #1 Ensure the Methods accurately reflect current practices across 18F.
