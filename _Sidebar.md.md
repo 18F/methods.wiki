@@ -9,4 +9,4 @@
 * [Submitting a pull request](https://github.com/18F/methods/wiki/Submitting-a-pull-request)
 
 # 18F Methods workshop
-* [Archived Methods](https://github.com/18F/methods/wiki/Archived-Methods)
+* [Archived methods](https://github.com/18F/methods/wiki/Archived-methods)
