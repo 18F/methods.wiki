@@ -8,5 +8,5 @@
 * [Labels](https://github.com/18F/methods/wiki/Labels)
 * [Submitting a pull request](https://github.com/18F/methods/wiki/Submitting-a-pull-request)
 
-# 18F Methods workshop
+# 18F Methods Archive
 * [Archived methods](https://github.com/18F/methods/wiki/Archived-methods)
