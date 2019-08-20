@@ -4,6 +4,7 @@
 
 # Navigating the 18F Methods
 * [Contributing](https://github.com/18F/methods/wiki/Contributing)
+* [Suggesting new Methods](https://github.com/18F/methods/wiki/Contributing#suggesting-new-methods)
 * [Content editing checklist](https://github.com/18F/methods/wiki/Content-editing-checklist)
 * [Labels](https://github.com/18F/methods/wiki/Labels)
 * [Submitting a pull request](https://github.com/18F/methods/wiki/Submitting-a-pull-request)
