@@ -12,3 +12,4 @@
 * [2019 Methods](https://github.com/18F/methods/wiki/2019-Goals)
 * [Methods team research strategy](https://github.com/18F/methods/wiki/Methods-team-research-strategy)
 * [Adding a new method](https://github.com/18F/methods/wiki/Adding-a-new-method-%5BWIP%5D)
+* [Research: Methods in Government](https://github.com/18F/methods/wiki/Methods-in-Government)
