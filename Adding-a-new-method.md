@@ -1,5 +1,4 @@
-# Note: This page is a work in progress
-This page will provide an overview of the process the Methods Team uses when adding or changing Methods on the site. 
+This page provides an overview of the process the Methods Team uses when adding or changing Methods on the site. 
 
 ## Content creation process
 
