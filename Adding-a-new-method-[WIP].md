@@ -1,9 +1,18 @@
 # Note: This page is a work in progress
 This page will provide an overview of the process the Methods Team uses when adding or changing Methods on the site. 
 
-## Criteria
-
 ## Content creation process
+
+- Receive submissions via [Google form](https://docs.google.com/forms/d/e/1FAIpQLSdnW3KyP3j6EkrwKeMQ2v9n_rQRJVn7xm_5aNpyXG5w4UtEEA/viewform?usp=sf_link)
+- Evaluate submission against [criteria](https://github.com/18F/methods/wiki/Contributing#suggesting-new-methods)
+    - If submission meets criteria, move to next step
+    - If submission does not meet criteria, follow-up with submitter to explain decision not to move forward with 
+    suggested addition 
+- Facilitate working session(s) to draft content with submitters
+- 18F methods team members refine content
+- Present method to someone unfamiliar with it to validate its usability and refine accordingly
+- Publish method to 18F Methods site
+
 
 ## Implementation on Github
 
