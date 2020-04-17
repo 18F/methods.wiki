@@ -9,8 +9,10 @@
 * [Archived methods](https://github.com/18F/methods/wiki/Archived-methods)
 
 # 18F Methods team resources
-* [Team responsibilities]((https://github.com/18F/methods/wiki/Team-responsibilities)
-* [2019 Methods](https://github.com/18F/methods/wiki/2019-Goals)
-* [Methods team research strategy](https://github.com/18F/methods/wiki/Methods-team-research-strategy)
+* [Team responsibilities](https://github.com/18F/methods/wiki/Team-responsibilities)
 * [Adding a new method](https://github.com/18F/methods/wiki/Adding-a-new-method)
-* [Research: Methods in Government](https://github.com/18F/methods/wiki/Methods-in-Government)
+* Research
+  * [Methods team research strategy](https://github.com/18F/methods/wiki/Methods-team-research-strategy)
+  * [Research: Methods in Government](https://github.com/18F/methods/wiki/Methods-in-Government)
+* Team strategy
+  * [2019 Methods Goals](https://github.com/18F/methods/wiki/2019-Goals)
