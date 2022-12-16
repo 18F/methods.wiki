@@ -20,6 +20,6 @@ You must have admin rights to this repo in order to create new tags and publish 
 1. Set Target as the `main` branch
 1. Set the Release title as the new tag number (example: `v2.5.9`)
 1. For release notes, click "Generate Release Notes"
-1. Refine and reorganize notes into **Added**, **Changed**, and **Fixed** headings
+1. Refine and reorganize notes into **Added**, **Updated**, and **Fixed** headings
 1. Check box "Set as the latest release"
 1. Publish release
