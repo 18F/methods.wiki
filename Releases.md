@@ -2,7 +2,7 @@ Since we release our site changes as soon as they’re approved, we treat releas
 
 Because we work in Github, we can take advantage of Github’s automated Release Notes features by tracking releases there.
 
-We publish new release notes right after every sprint cycle.
+We publish new release notes once a month.
 We use semantic versioning for our release versions, which is formatted as `v[MAJOR].[MINOR].[PATCH]` (example: `v2.5.8`).
 
 - **MAJOR** - uptick this number for redesigns or replatforming (rarest)
