@@ -13,6 +13,7 @@ We use semantic versioning for our release versions, which is formatted as `v[MA
 
 You must have admin rights to this repo in order to create new tags and publish new releases.
 
+1. Take a look at the release [notes view](https://github.com/orgs/18F/projects/35/views/7?visibleFields=%5B%22Repository%22%2C%22Title%22%2C%22Status%22%2C%22Linked+pull+requests%22%2C%22Labels%22%5D&filterQuery=status%3ADone) on our project board.  
 1. Go to the methods [releases page](https://github.com/18F/methods/releases)
 1. Click "Create a new release"
 1. Determine whether this sprint's work is a Major, Minor, or Patch release
@@ -20,6 +21,6 @@ You must have admin rights to this repo in order to create new tags and publish 
 1. Set Target as the `main` branch
 1. Set the Release title as the new tag number (example: `v2.5.9`)
 1. For release notes, click "Generate Release Notes"
-1. Refine and reorganize notes into **Added**, **Updated**, and **Fixed** headings
+1. Refine and reorganize notes on the issue in the release notes view under **Added**, **Updated**, and **Fixed** headings
 1. Check box "Set as the latest release"
 1. Publish release
