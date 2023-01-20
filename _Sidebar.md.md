@@ -1,5 +1,5 @@
 # Navigating the 18F Methods
-* [Contributing](https://github.com/18F/methods/wiki/Contributing)
+* [Contributing](https://github.com/18F/methods/blob/main/CONTRIBUTING.md)
 * [Suggesting new methods](https://github.com/18F/methods/wiki/Contributing#suggesting-new-methods)
 * [Labels](https://github.com/18F/methods/wiki/Labels)
 * [Submitting a pull request](https://github.com/18F/methods/wiki/Submitting-a-pull-request)
