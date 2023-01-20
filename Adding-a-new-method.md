@@ -3,7 +3,7 @@ This page provides an overview of the process the Methods Team uses when adding 
 ## Content creation process
 
 - Receive submissions via [Google form](https://docs.google.com/forms/d/e/1FAIpQLSdnW3KyP3j6EkrwKeMQ2v9n_rQRJVn7xm_5aNpyXG5w4UtEEA/viewform?usp=sf_link)
-- Evaluate submission against [criteria](https://github.com/18F/methods/wiki/Contributing#suggesting-new-methods)
+- Evaluate submission against [criteria](https://github.com/18F/methods/blob/main/CONTRIBUTING.md#suggesting-new-methods)
     - If submission meets criteria, move to next step
     - If submission does not meet criteria, follow-up with submitter to explain decision not to move forward with 
     suggested addition 
