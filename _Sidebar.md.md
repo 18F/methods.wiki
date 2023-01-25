@@ -1,6 +1,6 @@
 # 18F Methods
-* Welcome!
-* Vision
+* [Welcome!](https://github.com/18F/methods/wiki#welcome-to-the-18f-design-methods-wiki)
+* [Vision](https://github.com/18F/methods/wiki#18f-methods-content-vision-working-draft)
 
 # Who's on the team
 * Team roster
@@ -9,11 +9,12 @@
 * Guiding principles and practices
 * Agile ceremonies
 * Github issues
-* Labels
+* [Labels](https://github.com/18F/methods/wiki/Labels)
 * How issues move through the board
 * Code review
 * [Releases](https://github.com/18F/methods/wiki/Releases)
 * Where we document
+* [Adding a new method](https://github.com/18F/methods/wiki/Adding-a-new-method)
 
 
 # Technical information
@@ -24,10 +25,10 @@
 # Design resources
 * Style guidance
 * [Content editing checklist](https://github.com/18F/methods/wiki/Content-editing-checklist)
-* Design research
+* [Methods team research strategy](https://github.com/18F/methods/wiki/Methods-team-research-strategy)
 
 # 18F Methods Archive
 * [Archived methods](https://github.com/18F/methods/wiki/Archived-methods)
+* [Examples of Methods in Action!](https://github.com/18F/methods/wiki/Methods-in-Government)
 * [2019 Methods Goals](https://github.com/18F/methods/wiki/2019-Goals)
-* [Methods team research strategy](https://github.com/18F/methods/wiki/Methods-team-research-strategy)
-* [Research: Methods in Government](https://github.com/18F/methods/wiki/Methods-in-Government)
+
