@@ -1,6 +1,6 @@
 # 18F Methods
 * [Welcome!](https://github.com/18F/methods/wiki#welcome-to-the-18f-design-methods-wiki)
-* [Vision](https://github.com/18F/methods/wiki#18f-methods-content-vision-working-draft)
+* [Content vision](https://github.com/18F/methods/wiki#18f-methods-content-vision-working-draft)
 
 # Who's on the team
 * [Team roster](https://github.com/18F/methods/wiki/Team-roster)
