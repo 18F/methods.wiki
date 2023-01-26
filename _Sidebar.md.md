@@ -3,7 +3,7 @@
 * [Vision](https://github.com/18F/methods/wiki#18f-methods-content-vision-working-draft)
 
 # Who's on the team
-* Team roster
+* [Team roster](https://github.com/18F/methods/wiki/Team-roster)
 
 # How we work
 * [Guiding principles and practices](https://github.com/18F/methods/wiki/Guiding-principles-and-practices)
