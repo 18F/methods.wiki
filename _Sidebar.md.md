@@ -18,7 +18,7 @@
 
 
 # Technical information
-* Site architecture
+* [Site architecture](https://github.com/18F/methods/wiki/Site-architecture)
 * Syncing across repos
 * [Automated testing](https://github.com/18F/ux-guide/wiki/Automated-testing)
 
