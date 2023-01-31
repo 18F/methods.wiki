@@ -7,4 +7,4 @@ If you’re interested in editing or adding something to the Methods, start at [
 ## 18F Methods content vision
 The 18F Method cards help civic tech folks outside of 18F apply our best practices to their own work. It also helps potential and current partners to learn how 18F modernizes technology and explain that to others. To make it easier for them to do so, our content should be concise, simplified, step-by-step. 
 
-We seek to make our audiences feel confident and knowledgeable so that they’re more likely to apply human centered design methods in their own organization and/or hire a designer (whether via staff hire, vendor contract, or agreement w/ 18F). When they do, we will establish shared expectations of design work across government and achieve improved public services, better technology, and better partnerships.
+We seek to make our audiences feel confident and knowledgeable so that they’re more likely to apply human centered design methods in their own organization and/or hire a designer. When they do, we will establish shared expectations of design work across government and achieve improved public services, better technology, and better partnerships.
