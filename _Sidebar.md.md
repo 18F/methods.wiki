@@ -9,7 +9,7 @@
 * [Guiding principles and practices](https://github.com/18F/methods/wiki/Guiding-principles-and-practices)
 * [Agile ceremonies](https://github.com/18F/methods/wiki/Guiding-principles-and-practices#agile-ceremonies)
 * [Github issues](https://github.com/18F/methods/wiki/Guiding-principles-and-practices#github-issues)
-* [Labels](https://github.com/18F/methods/wiki/Guiding-principles-and-practices#labels)
+* [Labels and milestones](https://github.com/18F/methods/wiki/Guiding-principles-and-practices#labels)
 * [How issues move through the board](https://github.com/18F/methods/wiki/Guiding-principles-and-practices#how-issues-move-through-the-board)
 * [Code review](https://github.com/18F/methods/wiki/Guiding-principles-and-practices#code-review)
 * [Where we document](https://github.com/18F/methods/wiki/Guiding-principles-and-practices#where-we-document)
