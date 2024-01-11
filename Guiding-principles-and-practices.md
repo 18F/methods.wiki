@@ -1,4 +1,4 @@
-While there’s almost always someone on the team, who is on the team may fluctuate a lot!! Anyone working on this might get drafted to a billable project with little notice, so we optimize for helping people quickly onboard, contribute, and roll off. Facilitators strive to keep task assignments up to date, given that people may need to hop on and off the team with little notice.
+While there’s almost always someone on the team, who is on the team may fluctuate a lot! Anyone working on this might get drafted to a billable project with little notice, so we optimize for helping people quickly onboard, contribute, and roll off. Facilitators strive to keep task assignments up to date, given that people may need to hop on and off the team with little notice.
 
 # Agile ceremonies
 
@@ -16,7 +16,7 @@ The scope of an issue is any task associated with the product. This includes onb
 We’ve created a few [issue templates](https://github.com/18F/methods/issues/templates/edit) for basic task tracking, and onboarding an offboarding new teammates. These templates are synced across a few repos to help save time and track work consistently. If you make changes to the templates, an automatic PR should prompt you to check and see whether those changes need to be made to the [UX guide templates](https://github.com/18F/ux-guide/issues/templates/edit) and/or the [Methods templates](https://github.com/18F/methods/issues/templates/edit). You can read more about syncing [here]().
 
 # Labels & milestones
-We use primarily use **labels** to communicate:
+We primarily use **labels** to communicate:
  - the type of change the issue will result in (e.g., enhancement, bug fix)
  - skills the work might require (e.g. UX design, front end, engineering)
  - to which products the work is relevant (e.g. method cards, ux guide, other guides)
